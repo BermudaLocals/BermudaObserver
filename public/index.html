@@ -897,25 +897,25 @@ body {
 .ad-creative-overlay {
   position: absolute;
   inset: 0;
-  background: linear-gradient(to top, rgba(3,13,26,0.78), rgba(3,13,26,0.28));
+  background: linear-gradient(to top, rgba(3,13,26,0.55), transparent 38%);
   display: flex;
   flex-direction: column;
-  align-items: center;
-  justify-content: center;
+  align-items: flex-start;
+  justify-content: flex-end;
   gap: 6px;
-  padding: 12px;
-  text-align: center;
+  padding: 8px 12px;
   transition: background 0.3s;
 }
 
-.ad-creative:hover .ad-creative-overlay { background: linear-gradient(to top, rgba(3,13,26,0.85), rgba(3,13,26,0.4)); }
+.ad-creative:hover .ad-creative-overlay { background: linear-gradient(to top, rgba(3,13,26,0.7), transparent 45%); }
 
 .ad-creative-label {
   font-family: 'Oswald', sans-serif;
   color: #fff;
-  font-size: 15px;
+  font-size: 11px;
   font-weight: 700;
-  letter-spacing: 1px;
+  letter-spacing: 0.5px;
+  opacity: 0.9;
   text-shadow: 0 1px 6px rgba(0,0,0,0.6);
 }
 
