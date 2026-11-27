@@ -894,6 +894,20 @@ body {
   display: block;
 }
 
+/* On phones the fixed-height slots are narrow and cover-cropping would shred
+   banner text — fall back to a clean text-only card for filled ads. */
+@media (max-width: 640px) {
+  .ad-creative-img { display: none; }
+  .ad-creative { background: #0d1626; }
+  .ad-creative-overlay {
+    background: none;
+    align-items: center;
+    justify-content: center;
+    padding: 14px;
+  }
+  .ad-creative-label { font-size: 14px; opacity: 1; text-align: center; }
+}
+
 .ad-creative-overlay {
   position: absolute;
   inset: 0;
