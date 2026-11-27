@@ -1,38 +1,44 @@
 [
   {
     "slot": "premium-header",
-    "imageUrl": "/images/harbor.jpg",
-    "linkUrl": "https://ringbook-production.up.railway.app",
-    "label": "RingBook — AI Receptionist built in Bermuda · Answers every call 24/7 · Try the live demo free"
+    "imageUrl": "/ads/ringbook-wide.png",
+    "linkUrl": "https://ringbook-site-production.up.railway.app/",
+    "label": "RingBook — AI receptionist built in Bermuda · Call the live demo: +1 (320) 227-3328"
   },
   {
     "slot": "banner",
-    "imageUrl": "/images/harbor-sunset.jpg",
-    "linkUrl": "https://ringbook-production.up.railway.app",
-    "label": "Your business misses calls. RingBook doesn't. Bermuda-built AI receptionist — free live demo"
+    "imageUrl": "/ads/nvme-wide.png",
+    "linkUrl": "https://nvme.live/",
+    "label": "NVME — Create. Stream. Battle. · Free forever at nvme.live"
   },
   {
     "slot": "sidebar-1",
-    "imageUrl": "/images/beach.jpg",
-    "linkUrl": "https://creatorempire.app",
-    "label": "CreatorEmpire.app — AI Viral Video Studio · Try Free Today"
+    "imageUrl": "/ads/epass-tall.png",
+    "linkUrl": "https://bermuda-epass-production.up.railway.app/",
+    "label": "Bermuda ePass — AI island guide for visitors · First hour free"
   },
   {
     "slot": "sidebar-2",
-    "imageUrl": "/images/harbor-sunset.jpg",
-    "linkUrl": "https://lexai.llc",
-    "label": "LexAI.llc — AI-Powered Legal Platform for Bermuda"
+    "imageUrl": "/ads/glowx-tall.png",
+    "linkUrl": "https://app-production-109a.up.railway.app/home",
+    "label": "GlowX — Illuminate your content. Ignite your empire."
   },
   {
     "slot": "sidebar-3",
-    "imageUrl": "/images/town.jpg",
-    "linkUrl": "https://ringbook-production.up.railway.app",
-    "label": "RingBook — Never miss a customer call again · Free demo"
+    "imageUrl": "/ads/lexai-tall.png",
+    "linkUrl": "https://lexai.llc/",
+    "label": "LexAI — AI-powered legal help in plain language, Bermuda"
   },
   {
     "slot": "bottom",
-    "imageUrl": "/images/coastline.jpg",
-    "linkUrl": "https://ringbook-production.up.railway.app",
-    "label": "Built in Bermuda: RingBook AI Receptionist — try it on your own business's toughest calls"
+    "imageUrl": "/ads/nvme-wide2.png",
+    "linkUrl": "https://nvme.live/",
+    "label": "NVME — Go live free. Battle creators. Get discovered."
+  },
+  {
+    "slot": "footer-banner",
+    "imageUrl": "/ads/ringbook-wide.png",
+    "linkUrl": "https://ringbook-site-production.up.railway.app/",
+    "label": "RingBook — Never miss a customer call again · Free live demo"
   }
 ]
