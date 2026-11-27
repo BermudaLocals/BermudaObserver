@@ -3,42 +3,42 @@
     "slot": "premium-header",
     "imageUrl": "/ads/ringbook-wide.png",
     "linkUrl": "https://ringbook-site-production.up.railway.app/",
-    "label": "RingBook — AI receptionist built in Bermuda · Call the live demo: +1 (320) 227-3328"
+    "label": "RingBook \u00b7 AI receptionist"
   },
   {
     "slot": "banner",
     "imageUrl": "/ads/nvme-wide.png",
     "linkUrl": "https://nvme.live/",
-    "label": "NVME — Create. Stream. Battle. · Free forever at nvme.live"
+    "label": "NVME \u00b7 creator platform"
   },
   {
     "slot": "sidebar-1",
     "imageUrl": "/ads/epass-tall.png",
     "linkUrl": "https://bermuda-epass-production.up.railway.app/",
-    "label": "Bermuda ePass — AI island guide for visitors · First hour free"
+    "label": "Bermuda ePass \u00b7 visitor guide"
   },
   {
     "slot": "sidebar-2",
     "imageUrl": "/ads/glowx-tall.png",
     "linkUrl": "https://app-production-109a.up.railway.app/home",
-    "label": "GlowX — Illuminate your content. Ignite your empire."
+    "label": "GlowX \u00b7 creator-first platform"
   },
   {
     "slot": "sidebar-3",
     "imageUrl": "/ads/lexai-tall.png",
     "linkUrl": "https://lexai.llc/",
-    "label": "LexAI — AI-powered legal help in plain language, Bermuda"
+    "label": "LexAI \u00b7 Bermuda legal help"
   },
   {
     "slot": "bottom",
     "imageUrl": "/ads/nvme-wide2.png",
     "linkUrl": "https://nvme.live/",
-    "label": "NVME — Go live free. Battle creators. Get discovered."
+    "label": "NVME \u00b7 go live free"
   },
   {
     "slot": "footer-banner",
     "imageUrl": "/ads/ringbook-wide.png",
     "linkUrl": "https://ringbook-site-production.up.railway.app/",
-    "label": "RingBook — Never miss a customer call again · Free live demo"
+    "label": "RingBook \u00b7 live demo"
   }
 ]
