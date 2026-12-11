@@ -40,5 +40,11 @@
     "imageUrl": "/ads/ringbook-wide.png",
     "linkUrl": "https://ringbook-site-production.up.railway.app/",
     "label": "RingBook \u00b7 live demo"
+  },
+  {
+    "slot": "leaderboard",
+    "imageUrl": "/ads/ringbook-leaderboard.png",
+    "linkUrl": "https://ringbook-site-production.up.railway.app/",
+    "label": "RingBook: Never miss a customer call — 24/7 AI Receptionist for Bermuda businesses. Call +1 (320) 227-3328 to hear it live."
   }
 ]

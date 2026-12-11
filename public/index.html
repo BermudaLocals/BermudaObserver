@@ -869,7 +869,12 @@ body {
 
 .ad-slot-wrap { max-width: 1400px; margin: 0 auto; padding: 0 20px; }
 
-.ad-leaderboard-top { min-height: 96px; margin-top: 24px; }
+.ad-leaderboard-top { min-height: 128px; margin-top: 24px; }
+/* Wide house creative is typeset edge to edge — contain it so the phone
+   number is not cover-cropped on narrower desktops. The JSON label is the
+   mobile text card (images hide under 640px) and the image alt text. */
+.ad-leaderboard-top .ad-creative { background: #111111; }
+.ad-leaderboard-top .ad-creative-img { object-fit: contain; object-position: center; }
 .ad-rect { min-height: 250px; }
 .ad-infeed { min-height: 110px; margin: 32px 0; }
 .ad-inarticle { min-height: 120px; margin: 18px 0 4px; }
@@ -906,6 +911,11 @@ body {
     padding: 14px;
   }
   .ad-creative-label { font-size: 14px; opacity: 1; text-align: center; }
+  .ad-leaderboard-top .ad-creative-label { line-height: 1.35; }
+  .ad-leaderboard-top .ad-creative-overlay { padding: 28px 18px 16px; }
+}
+@media (min-width: 641px) {
+  .ad-leaderboard-top .ad-creative-overlay { display: none; }
 }
 
 .ad-creative-overlay {
@@ -982,7 +992,7 @@ body {
 .ad-unsold-sub { font-size: 11px; color: #7a93a3; }
 
 @media (max-width: 768px) {
-  .ad-leaderboard-top { min-height: 64px; margin-top: 16px; }
+  .ad-leaderboard-top { min-height: 120px; margin-top: 16px; }
   .ad-infeed { min-height: 90px; }
   .ad-rect { min-height: 200px; }
   .ad-creative-label { font-size: 13px; }
@@ -2510,7 +2520,7 @@ body {
 </div>
 
 <!-- ===== AD ZONE: TOP LEADERBOARD ===== -->
-<div class="ad-slot-wrap">
+<div class="ad-slot-wrap" data-ad-keep="1">
   <div class="ad-zone ad-leaderboard-top" data-ad-slot="leaderboard"></div>
 </div>
 
@@ -4025,7 +4035,7 @@ function applyRoute() {
 
   // Hide the homepage blocks; keep only the focused page view.
   // Elements marked data-ad-keep (the named ad placements:
-  // premium-header, banner, bottom) stay visible on every page.
+  // leaderboard, premium-header, banner, bottom) stay visible on every page.
   Array.prototype.forEach.call(body.children, el => {
     if (el !== pageView && !el.hasAttribute("data-ad-keep")) el.style.display = "none";
   });
